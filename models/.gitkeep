@@ -1,0 +1,3 @@
+# Trained model artefacts (.pkl files) are saved here after running:
+#   python train_model.py
+# or by clicking "Train Model" in the Streamlit app.
